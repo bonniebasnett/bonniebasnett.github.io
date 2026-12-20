@@ -1,6 +1,185 @@
-/* css styles */
-/* Make the website title in the navbar non-clickable */
+
+/* =====================
+   FONTS & BASE
+   ===================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Open+Sans:wght@300;400;600&display=swap');
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #2d2d2d;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  color: #2c3e50;
+}
+
+/* =====================
+   NAVBAR
+   ===================== */
+
+.navbar {
+  background-color: rgba(30, 50, 60, 0.95) !important;
+  backdrop-filter: blur(6px);
+  padding: 0.75rem 2rem;
+}
+
 .navbar-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  color: #ffffff !important;
+  letter-spacing: 0.05em;
   pointer-events: none;
   cursor: default;
+}
+
+.nav-link {
+  color: rgba(255,255,255,0.85) !important;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0 0.3rem;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: #a8d5e2 !important;
+}
+
+/* =====================
+   RESEARCH CARDS
+   ===================== */
+
+.research-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 16px rgba(0,0,0,0.08);
+  margin-bottom: 2rem;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.research-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 28px rgba(0,0,0,0.13);
+}
+
+.research-card-inner {
+  display: grid;
+  grid-template-columns: minmax(200px, 280px) minmax(0, 1fr);
+  align-items: stretch;
+}
+
+.research-img {
+  min-height: 220px;
+}
+
+.research-img img {
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.research-body {
+  padding: 1.8rem 2rem;
+}
+
+.research-body h3 {
+  margin-top: 0;
+  font-size: 1.15rem;
+  line-height: 1.4;
+}
+
+.research-body h3 a {
+  color: #2c3e50;
+  text-decoration: none;
+}
+
+.research-body h3 a:hover {
+  color: #2980b9;
+}
+
+/* =====================
+   PAGE HEADINGS
+   ===================== */
+
+#quarto-content h2 {
+  border-bottom: 2px solid #a8d5e2;
+  padding-bottom: 0.4rem;
+  margin-top: 2rem;
+}
+
+/* =====================
+   LINKS
+   ===================== */
+
+a {
+  color: #2980b9;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: #1a5276;
+}
+
+/* =====================
+   FOOTER
+   ===================== */
+
+.nav-footer {
+  background-color: #1e323c;
+  color: rgba(255,255,255,0.7);
+  font-size: 0.82rem;
+  padding: 1rem;
+}
+
+/* =====================
+   CV BUTTON
+   ===================== */
+
+.btn-primary {
+  background-color: #2c3e50;
+  border-color: #2c3e50;
+  margin-bottom: 1.5rem;
+  border-radius: 4px;
+  padding: 0.5rem 1.4rem;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+}
+
+.btn-primary:hover {
+  background-color: #1a252f;
+  border-color: #1a252f;
+}
+
+/* =====================
+   RESPONSIVE / MOBILE
+   ===================== */
+
+@media (max-width: 768px) {
+
+  .research-card-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .research-img {
+    height: 220px;
+    min-height: 0;
+  }
+
+  .research-img img {
+    height: 220px;
+    min-height: 0;
+  }
+
+  .research-body {
+    padding: 1.3rem;
+  }
 }
