@@ -288,3 +288,53 @@ a:hover {
   }
 }
 
+
+/* =====================
+   ABOUT PAGE ADJUSTMENTS
+   ===================== */
+
+/* Keep headshot centered in its column
+   and aligned with the About Me heading */
+
+.about-grid {
+  grid-template-columns: minmax(200px, 280px) minmax(0, 1fr);
+  align-items: start;
+  gap: 2.5rem;
+}
+
+.about-photo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: center;
+  padding-top: 0;
+}
+
+.about-photo img.headshot {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  margin: 0 auto 1.25rem;
+}
+
+/* Keep the bio heading aligned with the photo */
+
+.about-text h2 {
+  margin-top: 0;
+}
+
+/* Preserve mobile layout */
+
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .about-photo img.headshot {
+    max-width: 240px;
+  }
+}
+
