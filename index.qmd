@@ -41,52 +41,54 @@ In general, I love spending time in and around the ocean, photography, dancing, 
 
 ::::
 
-::: {.about-gallery}
 
-:::: {.gallery-column}
+<div class="about-gallery">
 
-::: {.gallery-item}
-![](images/BonnieB_Spanish_Shawl.jpg)
-:::
+  <div class="gallery-column">
 
-::: {.gallery-item}
-<video autoplay muted loop playsinline preload="metadata">
-  <source src="images/BonnieB_Clownfish.mp4" type="video/mp4">
-</video>
-:::
+    <div class="gallery-item">
+      <img src="images/BonnieB_Spanish_Shawl.jpg" alt="Spanish shawl nudibranch">
+    </div>
 
-::: {.gallery-item}
-![](images/BonnieB_Conference.jpg)
-:::
+    <div class="gallery-item">
+      <video autoplay muted loop playsinline preload="metadata">
+        <source src="images/BonnieB_Clownfish.mp4" type="video/mp4">
+      </video>
+    </div>
 
-::: {.gallery-item}
-![](images/BonnieB_Kelp.jpg)
-:::
+    <div class="gallery-item">
+      <img src="images/BonnieB_Conference.jpg" alt="Conference">
+    </div>
 
-::::
+    <div class="gallery-item">
+      <img src="images/BonnieB_Kelp.jpg" alt="Kelp forest">
+    </div>
 
-:::: {.gallery-column}
+  </div>
 
-::: {.gallery-item}
-<video autoplay muted loop playsinline preload="metadata">
-  <source src="images/BonnieB_GWS.mp4" type="video/mp4">
-</video>
-:::
+  <div class="gallery-column">
 
-::: {.gallery-item}
-![](images/BonnieB_MBA.jpg)
-:::
+    <div class="gallery-item">
+      <video autoplay muted loop playsinline preload="metadata">
+        <source src="images/BonnieB_GWS.mp4" type="video/mp4">
+      </video>
+    </div>
 
-::: {.gallery-item}
-![](images/BonnieB_ft.jpg)
-:::
+    <div class="gallery-item">
+      <img src="images/BonnieB_MBA.jpg" alt="Monterey Bay Aquarium">
+    </div>
 
-::: {.gallery-item}
-![](images/BonnieB_Community.jpg)
-:::
+    <div class="gallery-item">
+      <img src="images/BonnieB_ft.jpg" alt="Photo">
+    </div>
 
-::::
+    <div class="gallery-item">
+      <img src="images/BonnieB_Community.jpg" alt="Community">
+    </div>
 
-:::
+  </div>
+
+</div>
+
 
 :::
