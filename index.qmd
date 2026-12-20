@@ -18,7 +18,6 @@ title: ""
 ::: {.about-photo}
 ![](images/BonnieB_Headshot.jpg){.headshot}
 
-
 PhD Candidate, Bren School
 
 University of California, Santa Barbara
