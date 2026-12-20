@@ -185,3 +185,106 @@ a:hover {
     padding: 1rem;
   }
 }
+
+
+
+/* =====================
+   ABOUT PAGE
+   ===================== */
+
+.about-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* Headshot and bio side by side */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(200px, 280px) minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+  margin-bottom: 3rem;
+}
+
+.about-photo {
+  text-align: center;
+}
+
+.about-photo img.headshot {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  margin: 0 auto 1.25rem;
+  border-radius: 8px;
+}
+
+.about-text {
+  min-width: 0;
+}
+
+.about-text h2 {
+  margin-top: 0;
+}
+
+/* =====================
+   ABOUT PHOTO GALLERY
+   ===================== */
+
+.about-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  margin: 2rem auto;
+}
+
+.gallery-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-width: 0;
+}
+
+.gallery-item {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #f5f5f5;
+}
+
+.gallery-item img,
+.gallery-item video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* =====================
+   MOBILE LAYOUT
+   ===================== */
+
+@media (max-width: 768px) {
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .about-photo img.headshot {
+    max-width: 240px;
+  }
+
+  .about-gallery {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .gallery-column {
+    gap: 1rem;
+  }
+}
+
