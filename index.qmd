@@ -18,7 +18,6 @@ title: ""
 ::: {.about-photo}
 ![](images/BonnieB_Headshot.jpg){.headshot}
 
-**Bonnie Basnett** (she/her)
 
 PhD Candidate, Bren School
 
