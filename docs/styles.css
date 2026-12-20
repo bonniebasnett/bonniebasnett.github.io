@@ -341,7 +341,7 @@ a:hover {
 /* Shift name toward the center above the headshot */
 .hero-title {
   text-align: left;
-  padding-left: 280px;
+  padding-left: 25px;
 }
 
 .hero-banner .hero-overlay .hero-title {
