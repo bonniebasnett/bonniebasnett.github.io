@@ -26,3 +26,5 @@ format:
     theme: cosmo
     css: styles.css
     toc: false
+    grid:
+      body-width: 1200px
