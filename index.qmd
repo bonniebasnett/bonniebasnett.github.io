@@ -42,6 +42,7 @@ In general, I love spending time in and around the ocean, photography, dancing, 
 ::::
 
 
+```{=html}
 <div class="about-gallery">
 
   <div class="gallery-column">
@@ -90,5 +91,6 @@ In general, I love spending time in and around the ocean, photography, dancing, 
 
 </div>
 
+```
 
 :::
