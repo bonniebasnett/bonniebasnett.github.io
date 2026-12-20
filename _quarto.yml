@@ -1,0 +1,28 @@
+
+# Project settings: what kind of project and where rendered HTML goes
+project:
+  type: website
+  output-dir: docs
+
+# Site-wide settings: title and navigation bar
+website:
+  title: "Bonnie Basnett"
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: cv.qmd
+        text: CV
+      - href: contact.qmd
+        text: Contact
+
+# Look and feel
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false

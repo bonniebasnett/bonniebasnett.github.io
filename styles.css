@@ -1,0 +1,6 @@
+/* css styles */
+/* Make the website title in the navbar non-clickable */
+.navbar-brand {
+  pointer-events: none;
+  cursor: default;
+}

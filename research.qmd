@@ -1,0 +1,107 @@
+---
+title: "Research"
+---
+
+I utilize both an ecological and social lens to address questions in marine science, fisheries, and spatial ocean management. I have worked in the U.S., Latin America, and Polynesia with various groups including local communities, indigenous groups, governmental agencies, NGOs, managers, academics, and policy-makers.
+
+
+## Current Projects
+
+::: {.research-card}
+:::: {.research-card-inner}
+::: {.research-img}
+![](images/BonnieB_Presentation.jpg)
+:::
+::: {.research-body}
+### Drivers of Success and Failure in Mexico's Temporary Marine Closures
+
+We surveyed fishers and key stakeholders across four sites in Mexico to understand perceptions of success and failure of temporary closures. Three sites were largely perceived as successful. Across all sites, only 5% of participants wanted to eliminate their closure. Notably, even participants who viewed their closure as a failure preferred maintaining or adapting it to better meet their needs. These findings highlight the potential for temporary closures to advance equitable conservation by recognizing ecological goals and community livelihoods as complementary priorities.
+:::
+::::
+:::
+
+::: {.research-card}
+:::: {.research-card-inner}
+::: {.research-img}
+![](images/BonnieB_Snorkel.jpg)
+:::
+::: {.research-body}
+### Ecological Assessment of Mexico's Temporary Marine Closures
+
+We are evaluating 18 temporary closures in Mexico to gain insights into their ecological performance by using SCUBA monitoring data of fish and invertebrate communities. We will use our findings to inform the design and management of temporary closures in Mexico and other temporary closures worldwide.
+:::
+::::
+:::
+
+::: {.research-card}
+:::: {.research-card-inner}
+::: {.research-img}
+![](images/BonnieB_Mexico.jpg)
+:::
+::: {.research-body}
+### Fisher Compliance with Mexico's Marine Closures
+
+We conducted semi-structured in-depth interviews and household surveys with fishers and key stakeholders from four Mexican communities with temporary closures to gain insight on fisher compliance and non-compliance. We are currently assessing these perceptions to understand contexts in which fishers comply with temporary closures vs permanent closures, and how these may change over time.
+:::
+::::
+:::
+
+::: {.research-card}
+:::: {.research-card-inner}
+::: {.research-img}
+![](images/BonnieB_Boat.jpg)
+:::
+::: {.research-body}
+### Impacts of Marine Heatwaves on Mexico's Temporary Closures
+
+We use SCUBA monitoring and landings data from two Mexican communities to test whether temporary closures buffered losses during the 2014-2016 marine heatwave. We are investigating species composition and highlight key species shifts, with the goal to show cooperatives how they can pair species-specific heat thresholds with temperature forecasts to adjust closure parameters of harvesting choices. This study highlights temporary closures as an adaptable tool for climate-ready, community co-managed, small-scale fisheries. 
+
+:::
+::::
+:::
+---
+
+## Previous Projects
+
+::: {.research-card}
+:::: {.research-card-inner}
+::: {.research-img}
+![](images/BonnieB_Lingcod_Project.jpg)
+:::
+::: {.research-body}
+### The Lingcod Project
+
+Through an NSF funded research project, we investigated lingcod (*Ophiodon elongatus*) along the U.S. West Coast including from Alaska, Washington, Oregon, and California. Our study included an analysis of diet and trophic ecology, age and growth, blue-colored flesh, parasitology, and genetics.
+
+:::
+::::
+:::
+
+::: {.research-card}
+:::: {.research-card-inner}
+::: {.research-img}
+![](images/BonnieB_CCFRP.jpg)
+:::
+::: {.research-body}
+### [California Collaborative Fisheries Research Program (CCFRP)](https://www.ccfrp.org/)
+
+CCFRP is a community-based science program that collects hook-and-line, catch-and-release fishery independent data to evaluate California's Marine Protected Areas. As a science crew member, I participated in planning and facilitation of research trips, data collection and management, and dissemination of results to policymakers and the fishing community.
+
+:::
+::::
+:::
+
+::: {.research-card}
+:::: {.research-card-inner}
+::: {.research-img}
+![](images/BonnieB_CRFS_3.jpg)
+:::
+::: {.research-body}
+### [California Department of Fish & Wildlife - California Recreational Fisheries Survey (CRFS)](https://wildlife.ca.gov/Conservation/Marine/CRFS)
+
+CRFS is a year round program used to obtain fisheries dependent data on California's marine recreational fisheries to accurately estimate catch and effort in a time frame and on a scale that meets management needs. Through CRFS I became very familiar with the state government, fishing regulations, fish and invertebrate identification, data management, and actively engaged with the fishing community.
+
+:::
+::::
+:::
+---
