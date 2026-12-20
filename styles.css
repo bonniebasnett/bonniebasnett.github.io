@@ -170,22 +170,18 @@ a:hover {
    ===================== */
 
 @media (max-width: 768px) {
-
   .research-card-inner {
     grid-template-columns: 1fr;
-  }
-
-  .research-img {
-    height: 220px;
-    min-height: 0;
+    gap: 0.5rem;
   }
 
   .research-img img {
-    height: 220px;
-    min-height: 0;
+    max-height: 240px;
+    width: 100%;
+    object-fit: contain;
   }
 
   .research-body {
-    padding: 1.3rem;
+    padding: 1rem;
   }
 }
