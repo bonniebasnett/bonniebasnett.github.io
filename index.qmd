@@ -1,3 +1,4 @@
+
 ---
 title: ""
 ---
@@ -18,8 +19,11 @@ title: ""
 ![](images/BonnieB_Headshot.jpg){.headshot}
 
 **Bonnie Basnett** (she/her)
+
 PhD Candidate, Bren School
+
 University of California, Santa Barbara
+
 [bonniebasnett@ucsb.edu](mailto:bonniebasnett@ucsb.edu)
 :::
 
@@ -28,7 +32,7 @@ University of California, Santa Barbara
 
 I am an interdisciplinary marine scientist that is interested in finding sustainable solutions to achieve marine conservation goals while supporting fisheries and livelihoods.
 
-Currently, I am a PhD Candidate at the [Bren School of Environmental Science and Management](https://bren.ucsb.edu/) at UC Santa Barbara, advised by [Steve Gaines](https://gaineslabucsb.com/) and committee members [Anastasia Quintana](https://stri.si.edu/scientist/anastasia-quintana) and [David Pellow](https://es.ucsb.edu/people/david-pellow). 
+Currently, I am a PhD Candidate at the [Bren School of Environmental Science and Management](https://bren.ucsb.edu/) at UC Santa Barbara, advised by [Steve Gaines](https://gaineslabucsb.com/) and committee members [Anastasia Quintana](https://stri.si.edu/scientist/anastasia-quintana) and [David Pellow](https://es.ucsb.edu/people/david-pellow).
 
 Prior to Bren, I built up an array of skills working across the marine sector. I obtained a master's degree in marine science from Moss Landing Marine Laboratories (MLML), where I worked on various fisheries-based projects along the U.S. West Coast. At the same time, I worked for the California Department of Fish & Wildlife to collect and process fishery-dependent data. Prior to all of my fisheries-specific work, I've also worked with marine mammals, sea turtles, and in several aquariums. In my spare time, I was a volunteer SCUBA diver at the Monterey Bay Aquarium for 8+ years.
 
@@ -36,5 +40,53 @@ In general, I love spending time in and around the ocean, dancing, and eating av
 :::
 
 ::::
+
+::: {.about-gallery}
+
+:::: {.gallery-column}
+
+::: {.gallery-item}
+![](images/BonnieB_Spanish_Shawl.jpg)
+:::
+
+::: {.gallery-item}
+<video autoplay muted loop playsinline preload="metadata">
+  <source src="images/BonnieB_Clownfish.mp4" type="video/mp4">
+</video>
+:::
+
+::: {.gallery-item}
+![](images/BonnieB_Conference.jpg)
+:::
+
+::: {.gallery-item}
+![](images/BonnieB_Kelp.jpg)
+:::
+
+::::
+
+:::: {.gallery-column}
+
+::: {.gallery-item}
+<video autoplay muted loop playsinline preload="metadata">
+  <source src="images/BonnieB_GWS.mp4" type="video/mp4">
+</video>
+:::
+
+::: {.gallery-item}
+![](images/BonnieB_MBA.jpg)
+:::
+
+::: {.gallery-item}
+![](images/BonnieB_ft.jpg)
+:::
+
+::: {.gallery-item}
+![](images/BonnieB_Community.jpg)
+:::
+
+::::
+
+:::
 
 :::
