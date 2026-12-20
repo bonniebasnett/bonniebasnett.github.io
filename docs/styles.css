@@ -338,3 +338,8 @@ a:hover {
   }
 }
 
+/* Shift name toward the center above the headshot */
+.hero-title {
+  text-align: left;
+  padding-left: 280px;
+}
