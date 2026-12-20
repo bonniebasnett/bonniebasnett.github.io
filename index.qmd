@@ -43,6 +43,7 @@ In general, I love spending time in and around the ocean, photography, dancing, 
 
 
 ```{=html}
+
 <div class="about-gallery">
 
   <div class="gallery-column">
@@ -65,6 +66,12 @@ In general, I love spending time in and around the ocean, photography, dancing, 
       <img src="images/BonnieB_Kelp.jpg" alt="Kelp forest">
     </div>
 
+    <div class="gallery-item">
+      <video autoplay muted loop playsinline preload="metadata">
+        <source src="images/BonnieB_mobulas.mp4" type="video/mp4">
+      </video>
+    </div>
+
   </div>
 
   <div class="gallery-column">
@@ -80,7 +87,7 @@ In general, I love spending time in and around the ocean, photography, dancing, 
     </div>
 
     <div class="gallery-item">
-      <img src="images/BonnieB_ft.jpg" alt="Photo">
+      <img src="images/BonnieB_ft.jpg" alt="Fieldwork">
     </div>
 
     <div class="gallery-item">
@@ -90,6 +97,7 @@ In general, I love spending time in and around the ocean, photography, dancing, 
   </div>
 
 </div>
+
 
 ```
 
