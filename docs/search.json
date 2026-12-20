@@ -1,26 +1,5 @@
 [
   {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
-    "section": "",
-    "text": "2026 Aceves Bueno, E., Lauer, M., Lindkvist, E., Isbell, O., Basnett, B., Fang, Y., Sierra Castillo, L., Weaver, A., Fulton, S., Wencelius, J., Gaines, S., Quintana, A., 2026. Temporal dimensions in marine spatial closures. Cambridge Prisms: Coastal Futures. https://doi.org/10.1017/cft.2026.10034\n2025 Sierra Castillo, L., Knott, C., Quintana, A., Spalding, A., Aceves Bueno, E., Blythe, J., Rivera, A., Basnett, B. 2025. Community-Centered Approaches to Aquaculture in Small-Scale Fisheries. Ambio. https://doi.org/10.1007/s13280-025-02302-w\n2024 Ziegler, S., Brooks, R., Bellquist, L., Caselle, J., Morgan, S., Mulligan, T., Ruttenburg, B., Semmens, B., Starr, R., Tyburczy, J., Wendt, D., Buchheister, A., Marin Jarrin, J., Pasparakis, C., Jorgensen, S., Chiu, J., Colby, J., Coscino, C., Davis, L., Castro, F., Elstner, J., Honeyman, C., Jarvis Mason, E., Johnston, E., Small, S., Staton, J., Waltz, G., Basnett, B., Satterthwaite, E., Killeen, H., Dibble, C., Hamilton., S. 2024. Collaborative fisheries research reveals reserve size and age determine efficacy across a network of marine protected areas. Conservation Letters. https://doi.org/10.1111/conl.13000\n2021 Wood, C., Leslie, K., Greene, A., Lam, L., Basnett, B., Hamilton, S., Samhouri, J., 2021. The weaker sex: Male lingcod (Ophiodon elongatus) with blue color polymorphism are more burdened by parasites than are other sex-color combinations. PLoS ONE. https://doi.org/10.1371/journal.pone.0261202\n2021 Galloway, A., Beaudreau, A., Thomas, M., Basnett, B., Lam, L., Hamilton, S., Andrews, K., Schram, J., Watson, J., Samhouri, J., 2021. Assessing prevalence and correlates of blue-colored flesh in lingcod (Ophiodon elongatus) across their geographic range. Marine Biology. https://doi.org/10.1007/s00227-021-03936-6\n2021 Lam, L., Basnett, B., Haltuch, M., Cope, J., Andrews, K., Nichols, K., Longo, G., Samhouri, J., Hamilton, S., 2021. Geographic variability in lingcod (Ophiodon elongatus) life-history and demography along the U.S. West Coast: Oceanographic drivers and management implications. Marine Ecology Progress Series. https://doi.org/10.3354/meps13750\n2020 Longo, G., Lam, L., Basnett, B., Samhouri, J., Hamilton, S., Andrews, K., Williams, G., Goetz, G., McClure, M., Nichols, K., 2020. Strong population differentiation in lingcod (Ophiodon elongatus) is driven by a small portion of the genome. Evolutionary Applications. https://doi.org/10.1111/eva.13037\n2017 Alvarado, N., Boyle, C., Brown, B.L., Cline, A., Rond, C.D., Ferrin, S., Friedlander, C., Gonzales, C., Herrmann, C., Leavitt, G. and Lemon, L., 2017. The spatio-temporal mosaic of scientific research: a case study from Monterey Bay National Marine Sanctuary. Marine Sanctuaries Conservation Series. https://sanctuaries.noaa.gov/science/conservation/spatio-temporal-mosaic-of-scientific-research.html —"
-  },
-  {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "Curriculum Vitae",
-    "section": "",
-    "text": "Download my CV (PDF)\n\n\n&lt;p&gt;\nYour browser does not support iframes. &lt;a href=\"cv/Bonnie_Basnett_CV_2026.pdf\"&gt;Download the CV here.&lt;/a&gt;\n&lt;/p&gt;"
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "Let’s collaborate! Please reach out to me with any inquiries about my research or potential collaboration opportunities.\n\nEmail bonniebasnett@ucsb.edu\nMailing Address Bren School of Environmental Science & Management University of California, Santa Barbara Santa Barbara, CA 93106 —"
-  },
-  {
     "objectID": "research.html",
     "href": "research.html",
     "title": "Research",
@@ -47,5 +26,26 @@
     "title": "Bonnie Basnett",
     "section": "About Me",
     "text": "About Me\nI am an interdisciplinary marine scientist that is interested in finding sustainable solutions to achieve marine conservation goals while supporting fisheries and livelihoods.\nCurrently, I am a PhD Candidate at the Bren School of Environmental Science and Management at UC Santa Barbara, advised by Steve Gaines and committee members Anastasia Quintana and David Pellow.\nPrior to Bren, I built up an array of skills working across the marine sector. I obtained a master’s degree in marine science from Moss Landing Marine Laboratories (MLML), where I worked on various fisheries-based projects along the U.S. West Coast. At the same time, I worked for the California Department of Fish & Wildlife to collect and process fishery-dependent data. Prior to all of my fisheries-specific work, I’ve also worked with marine mammals, sea turtles, and in several aquariums. In my spare time, I was a volunteer SCUBA diver at the Monterey Bay Aquarium for 8+ years.\nIn general, I love spending time in and around the ocean, dancing, and eating avocados."
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Download my CV (PDF)\n\n\n&lt;p&gt;\nYour browser does not support iframes. &lt;a href=\"cv/Bonnie_Basnett_CV_2026.pdf\"&gt;Download the CV here.&lt;/a&gt;\n&lt;/p&gt;"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Let’s collaborate! Please reach out to me with any inquiries about my research or potential collaboration opportunities.\n\nEmail bonniebasnett@ucsb.edu\nMailing Address Bren School of Environmental Science & Management University of California, Santa Barbara Santa Barbara, CA 93106 —"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "2026 Aceves Bueno, E., Lauer, M., Lindkvist, E., Isbell, O., Basnett, B., Fang, Y., Sierra Castillo, L., Weaver, A., Fulton, S., Wencelius, J., Gaines, S., Quintana, A., 2026. Temporal dimensions in marine spatial closures. Cambridge Prisms: Coastal Futures. https://doi.org/10.1017/cft.2026.10034\n2025 Sierra Castillo, L., Knott, C., Quintana, A., Spalding, A., Aceves Bueno, E., Blythe, J., Rivera, A., Basnett, B. 2025. Community-Centered Approaches to Aquaculture in Small-Scale Fisheries. Ambio. https://doi.org/10.1007/s13280-025-02302-w\n2024 Ziegler, S., Brooks, R., Bellquist, L., Caselle, J., Morgan, S., Mulligan, T., Ruttenburg, B., Semmens, B., Starr, R., Tyburczy, J., Wendt, D., Buchheister, A., Marin Jarrin, J., Pasparakis, C., Jorgensen, S., Chiu, J., Colby, J., Coscino, C., Davis, L., Castro, F., Elstner, J., Honeyman, C., Jarvis Mason, E., Johnston, E., Small, S., Staton, J., Waltz, G., Basnett, B., Satterthwaite, E., Killeen, H., Dibble, C., Hamilton., S. 2024. Collaborative fisheries research reveals reserve size and age determine efficacy across a network of marine protected areas. Conservation Letters. https://doi.org/10.1111/conl.13000\n2021 Wood, C., Leslie, K., Greene, A., Lam, L., Basnett, B., Hamilton, S., Samhouri, J., 2021. The weaker sex: Male lingcod (Ophiodon elongatus) with blue color polymorphism are more burdened by parasites than are other sex-color combinations. PLoS ONE. https://doi.org/10.1371/journal.pone.0261202\n2021 Galloway, A., Beaudreau, A., Thomas, M., Basnett, B., Lam, L., Hamilton, S., Andrews, K., Schram, J., Watson, J., Samhouri, J., 2021. Assessing prevalence and correlates of blue-colored flesh in lingcod (Ophiodon elongatus) across their geographic range. Marine Biology. https://doi.org/10.1007/s00227-021-03936-6\n2021 Lam, L., Basnett, B., Haltuch, M., Cope, J., Andrews, K., Nichols, K., Longo, G., Samhouri, J., Hamilton, S., 2021. Geographic variability in lingcod (Ophiodon elongatus) life-history and demography along the U.S. West Coast: Oceanographic drivers and management implications. Marine Ecology Progress Series. https://doi.org/10.3354/meps13750\n2020 Longo, G., Lam, L., Basnett, B., Samhouri, J., Hamilton, S., Andrews, K., Williams, G., Goetz, G., McClure, M., Nichols, K., 2020. Strong population differentiation in lingcod (Ophiodon elongatus) is driven by a small portion of the genome. Evolutionary Applications. https://doi.org/10.1111/eva.13037\n2017 Alvarado, N., Boyle, C., Brown, B.L., Cline, A., Rond, C.D., Ferrin, S., Friedlander, C., Gonzales, C., Herrmann, C., Leavitt, G. and Lemon, L., 2017. The spatio-temporal mosaic of scientific research: a case study from Monterey Bay National Marine Sanctuary. Marine Sanctuaries Conservation Series. https://sanctuaries.noaa.gov/science/conservation/spatio-temporal-mosaic-of-scientific-research.html —"
   }
 ]
