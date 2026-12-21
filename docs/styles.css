@@ -341,10 +341,39 @@ a:hover {
 /* Shift name toward the center above the headshot */
 .hero-title {
   text-align: left;
-  padding-left: 30px;
+  padding-left: 38px;
 }
 
 .hero-banner .hero-overlay .hero-title {
   position: relative;
-  left: 30px;
+  left: 38px;
+}
+
+/* Contact page layout */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.contact-image img {
+  display: block;
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
+.contact-info {
+  padding: 1rem;
+}
+
+@media (max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
 }
