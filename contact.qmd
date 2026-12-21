@@ -4,6 +4,14 @@ title: "Contact"
 
 Let's collaborate! Please reach out to me with any inquiries about my research or potential collaboration opportunities.
 
+::: {.contact-grid}
+
+::: {.contact-image}
+![](images/BonnieB_Baja.JPG)
+:::
+
+::: {.contact-info}
+
 **Email**
 
 [bonniebasnett@ucsb.edu](mailto:bonniebasnett@ucsb.edu)
@@ -14,8 +22,5 @@ Bren School of Environmental Science & Management
 University of California, Santa Barbara  
 Santa Barbara, CA 93106
 
-::: {.text-center}
-
-![](images/BonnieB_Baja.JPG){width=400px}
-
+:::
 :::
