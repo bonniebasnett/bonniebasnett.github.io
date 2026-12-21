@@ -24,6 +24,7 @@ website:
 # Look and feel
 format:
   html:
+    include-in-header: google-verification.html
     theme: cosmo
     css: styles.css
     toc: false
